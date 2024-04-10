@@ -14,5 +14,11 @@ ARCH : ``distrobox-create --image docker.io/library/archlinux:latest --name arch
 
 UBUNTU : ``distrobox-create --image docker.io/library/ubuntu:22.04 --name ubuntu``
 
+custom home : --home /virusz4274/distrobox-dir
+
+Use host's NVidia drivers integration : --nvidia
+
+
+
 OTHER IMAGES : [IMAGES](https://github.com/89luca89/distrobox/blob/main/docs/compatibility.md#containers-distros)
 
